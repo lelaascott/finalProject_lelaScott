@@ -1,0 +1,83 @@
+[
+  {
+    "id": 1,
+    "name": "ZEKROM",
+    "type": "Electric",
+    "hp": 120,
+    "sprite": "https://img.pokemondb.net/sprites/scarlet-violet/normal/zekrom.png",
+    "moves": [
+      {
+        "name": "Thunder Fang",
+        "type": "Electric",
+        "power": 65,
+        "accuracy": 95
+      },
+      {
+        "name": "Dragon Claw",
+        "type": "Dragon",
+        "power": 80,
+        "accuracy": 100
+      },
+      {
+        "name": "Bolt Strike",
+        "type": "Electric",
+        "power": 130,
+        "accuracy": 85
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "TYPHLOSION",
+    "type": "Fire",
+    "hp": 120,
+    "sprite": "https://img.pokemondb.net/sprites/scarlet-violet/normal/typhlosion.png",
+    "moves": [
+      {
+        "name": "Smokescreen",
+        "type": "Normal",
+        "power": 20,
+        "accuracy": 100
+      },
+      {
+        "name": "Eruption",
+        "type": "Fire",
+        "power": 150,
+        "accuracy": 100
+      },
+      {
+        "name": "Thunder Fang",
+        "type": "Electric",
+        "power": 75,
+        "accuracy": 100
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "name": "MIMIKYU",
+    "type": "Ghost",
+    "hp": 100,
+    "sprite": "https://img.pokemondb.net/sprites/sword-shield/normal/mimikyu.png",
+    "moves": [
+      {
+        "name": "Tackle",
+        "type": "Ghost",
+        "power": 40,
+        "accuracy": 100
+      },
+      {
+        "name": "Play Rough",
+        "type": "Fairy",
+        "power": 90,
+        "accuracy": 90
+      },
+      {
+        "name": "Woodhammer",
+        "type": "Grass",
+        "power": 120,
+        "accuracy": 100
+      }
+    ]
+  }
+]
